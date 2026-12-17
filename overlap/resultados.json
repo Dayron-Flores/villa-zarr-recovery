@@ -1,0 +1,27 @@
+{
+  "bounding_blocks": 945,
+  "coverage_sha256": "e5095be3137e6c9efdd69be7138cc92abbd175405e856a9538d2b44f38980189",
+  "data_bytes": 717225984,
+  "different_u8": 0,
+  "excluded": 603,
+  "header_bytes": 239,
+  "index_bytes": 29187,
+  "matched_windows": 32,
+  "maximum_error": 1.1368683772161603e-13,
+  "measured_data_writes": 342,
+  "previous_blocks": 619,
+  "prior_headers_bytes": 7648,
+  "rejected_sample_zyx": [
+    8064,
+    3200,
+    2432
+  ],
+  "samples": 32924784,
+  "saved_bytes": 580911104,
+  "secondary_bytes": 81788928,
+  "source_counts": {
+    "0": 303,
+    "1": 18,
+    "2": 21
+  }
+}

@@ -1,0 +1,9 @@
+pair,position,mode,blocks,seconds
+1,1,individual,619,1.408034
+1,2,union,342,0.585261
+2,1,union,342,0.56664
+2,2,individual,619,1.162013
+3,1,individual,619,1.084107
+3,2,union,342,0.625962
+4,1,union,342,0.672756
+4,2,individual,619,1.220452

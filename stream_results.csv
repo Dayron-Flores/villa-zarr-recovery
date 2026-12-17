@@ -1,0 +1,5 @@
+case,windows,cache_chunks,loads,cache_hits,secondary_loads,payload_bytes,samples,different_u8,max_abs_error_bound
+box_no_retention,32,0,619,0,71,1298137088,287807595,0,0
+box_lru,32,64,429,190,44,899678208,287807595,0,0
+sparse_lru,32,64,212,33,27,444596224,1048576,0,1e-9
+surface_lru,32,64,268,5702,36,562036736,32924784,0,1e-9
